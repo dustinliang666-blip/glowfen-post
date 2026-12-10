@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Reservoir Switchback</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="level.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div><p class="location">North reservoir</p><h1>Reservoir Switchback</h1></div>
+      <button id="reset" type="button">Reset</button>
+    </header>
+    <section class="screen" aria-label="Playable reservoir">
+      <canvas id="view" width="800" height="448" aria-label="First-person view. Follow the amber stair or blue gallery."></canvas>
+      <div class="hud"><span id="location">Intake landing</span><span id="timer">0:00</span></div>
+      <span class="reticle" aria-hidden="true"></span>
+      <div id="objective" class="objective" aria-live="polite">Turn the amber wheel, then light the beacon.</div>
+      <div id="finish" class="finish" hidden>
+        <p class="location">Signal restored</p>
+        <h2>The reservoir is lit.</h2>
+        <p id="result"></p>
+        <button type="button" id="again">Walk it again</button>
+      </div>
+    </section>
+    <div class="toolbar">
+      <p class="desktop-keys"><kbd>WASD</kbd> Move <kbd>← →</kbd> Turn <kbd>E</kbd> Use <kbd>M</kbd> Survey</p>
+      <div class="touch-keys" aria-label="Movement controls">
+        <button type="button" data-hold="ArrowLeft" aria-label="Turn left">↶</button>
+        <button type="button" data-hold="KeyW" aria-label="Walk forward">↑</button>
+        <button type="button" data-hold="KeyS" aria-label="Walk backward">↓</button>
+        <button type="button" data-hold="ArrowRight" aria-label="Turn right">↷</button>
+        <button type="button" id="use">Use</button>
+      </div>
+      <button type="button" id="survey" aria-pressed="false">Survey</button>
+    </div>
+    <p class="route"><span>●</span> Amber stair is shorter and narrow. <span>●</span> Blue gallery is wider and rises gradually.</p>
+  </main>
+</body>
+</html>
