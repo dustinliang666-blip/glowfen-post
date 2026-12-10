@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Siltback, an original pixel creature with idle and spore-cast animation.">
+<title>Siltback | Creature animation</title>
+<style>
+  * { box-sizing: border-box }
+  :root { color-scheme: dark; color: #ebf4e0; background: #132524; font: 16px/1.55 system-ui, sans-serif }
+  body { margin: 0 }
+  main { max-width: 1030px; width: calc(100% - 36px); margin: 45px auto }
+  h1,h2,p,figure { margin: 0 }
+  h1 { font: 600 clamp(54px, 10vw, 112px)/.92 Georgia, serif; letter-spacing: -.07em }
+  h2 { font-size: 18px }
+  p { color: #b0cdc4 }
+  .intro { max-width: 42ch; margin: 16px 0 25px }
+  .layout { display: grid; grid-template-columns: 1.03fr 1fr; gap: 32px; align-items: start }
+  .stage { border: 1px solid #43675d; background: radial-gradient(ellipse at 50% 66%, #35594d, #192f2d 68%); }
+  .stage canvas { width: 100%; display: block; image-rendering: pixelated; }
+  .controls { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0 }
+  button, a.download { font: 600 14px/1.3 system-ui, sans-serif; padding: 9px 13px; border: 1px solid #577d70; border-radius: 4px; background: #1e4038; color: #ebf4e0; cursor: pointer; text-decoration: none }
+  button[aria-pressed=true] { background: #d2e6a2; color: #1e352c; border-color: #d2e6a2 }
+  button:focus-visible,a:focus-visible { outline: 2px solid #fbd17e; outline-offset: 4px }
+  .film { border-top: 1px solid #416658; padding: 13px 0 18px }
+  .film h2 { margin-bottom: 4px }
+  .film p { font-size: 14px }
+  .film canvas { width: 100%; background: #1b302d; display: block; image-rendering: pixelated; margin: 10px 0 }
+  figcaption, #caption { color: #b0cdc4; font-size: 14px }
+  .download { display: inline-block }
+  footer { margin-top: 24px; color: #b0cdc4; font-size: 13px }
+  footer a { color: #d2e6a2 }
+  @media(max-width:730px) { main { margin-top: 28px } .layout { grid-template-columns: 1fr; gap: 24px } }
+</style>
+<main>
+  <h1>Siltback</h1>
+  <p class="intro">A marsh creature that flashes its shoulder plates before releasing a burst of light spores.</p>
+  <div class="layout">
+    <figure>
+      <div class="stage"><canvas id="preview" width="48" height="32" role="img" aria-label="Animated Siltback creature"></canvas></div>
+      <div class="controls">
+        <button type="button" data-mode="idle" aria-pressed="true">Idle</button>
+        <button type="button" data-mode="cast" aria-pressed="false">Spore cast</button>
+        <button type="button" id="pause" aria-pressed="false">Pause</button>
+      </div>
+      <figcaption id="caption">Idle · shoulder frills lift as the creature breathes</figcaption>
+    </figure>
+    <div>
+      <section class="film">
+        <h2>Idle</h2>
+        <p>A grounded two-pose breath with a blink and a tail fan.</p>
+        <canvas id="idle" width="192" height="32" role="img" aria-label="Four idle frames"></canvas>
+      </section>
+      <section class="film">
+        <h2>Spore cast</h2>
+        <p>Gather, kindle, release, settle. The warm shoulder plates telegraph the release.</p>
+        <canvas id="cast" width="192" height="32" role="img" aria-label="Four spore cast frames"></canvas>
+      </section>
+      <a id="sheet-download" class="download" download="siltback-atlas.png">Download sprite atlas</a>
+    </div>
+  </div>
+  <footer>Original palette, silhouette and animation created with Codex assistance. <a href="../">Glowfen Post environment sample</a></footer>
+</main>
+<script src="./sprite.js" defer></script>
+</html>
