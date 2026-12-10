@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Original pixel-art samples by Dustin Liang, including a game-scale storefront, river props and character animation.">
+  <title>Pixel art portfolio · Dustin Liang</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; background: #162126; color: #f5ebd7; }
+    body { margin: 0 auto; max-width: 64rem; padding: clamp(1.2rem, 5vw, 3.5rem); }
+    header { margin: 0 0 2.5rem; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.15; margin: 0 0 .6rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3.7rem); }
+    h2 { font-size: 1.45rem; }
+    p { margin: 0 0 .9rem; max-width: 60ch; color: #cfd5c8; }
+    a { color: #f2cf92; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #f2cf92; outline-offset: 3px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,23rem),1fr)); gap: 1.1rem; }
+    article { border: 1px solid #3b5054; border-radius: .7rem; overflow: hidden; background: #1d2930; }
+    article img { width: 100%; height: auto; display: block; image-rendering: pixelated; }
+    .copy { padding: 1rem 1.15rem .55rem; }
+    footer { border-top: 1px solid #3b5054; margin-top: 2rem; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pixel art portfolio</h1>
+    <p>Dustin Liang · Game-scale buildings, props and character animation</p>
+  </header>
+  <main class="grid">
+    <article>
+      <img src="corner-street-preview.png" width="512" height="384" alt="A terracotta-roof shop with a striped awning beside a street corner">
+      <div class="copy">
+        <h2>Corner shop</h2>
+        <p>A 48 px storefront study on an overhead square grid. The roof, awning and doorway read separately at game scale.</p>
+        <p><a href="corner-street-at-1x.png">View the street at actual size</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="river-props-preview.jpg" width="480" height="360" alt="Twelve sprites: lantern, satchel, post box, bell, compass, canoe, rope, sign, lily, frog, crate and stone gauge">
+      <div class="copy">
+        <h2>Glowfen River Props</h2>
+        <p>Twelve preview sprites from a 28-prop collection. Each source sprite fits a 16 × 16 px tile.</p>
+        <p><a href="../">Play the Glowfen Post tile demo</a></p>
+      </div>
+    </article>
+    <article>
+      <div class="copy">
+        <h2>Siltback</h2>
+        <p>A small creature with two four-frame animations. Body weight and silhouette change between idle and release.</p>
+        <p><a href="../siltback/">See both animations</a></p>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <p>Original samples made with Codex assistance. <a href="mailto:dustinliang666@gmail.com">Contact Dustin Liang</a></p>
+  </footer>
+</body>
+</html>
