@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A playable original pixel-art sample for a marsh courier game.">
+<title>Glowfen Post</title>
+<style>
+  :root { color-scheme: dark; background: #101820; color: #edf2dd; font: 16px/1.5 system-ui, sans-serif }
+  * { box-sizing: border-box }
+  body { margin: 0 }
+  main { width: min(920px, 100% - 32px); margin: 36px auto 52px }
+  h1 { font: 600 clamp(40px, 8vw, 76px)/1 Georgia, serif; letter-spacing: -.06em; margin: 0 }
+  p { margin: 10px 0 18px; color: #a8c5bf }
+  .world { padding: 8px; border: 1px solid #3b625d; background: #162629 }
+  canvas { display: block; width: 100%; height: auto; image-rendering: pixelated }
+  canvas:focus-visible, button:focus-visible { outline: 3px solid #ffe389; outline-offset: 3px }
+  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px }
+  output { color: #ffe389; font-weight: 650 }
+  button { font: inherit; padding: 9px 14px; color: inherit; background: #203d3d; border: 1px solid #426962; border-radius: 4px }
+  button:hover { background: #2b5150 }
+  .directions { display: flex; gap: 5px }
+  .directions button { width: 42px; padding-inline: 0 }
+  figure { margin: 30px 0 0; padding-top: 18px; border-top: 1px solid #304745 }
+  .atlas { width: min(576px, 100%); margin-top: 10px; background: #14232a }
+  figcaption { color: #b6d3c9; font-size: 14px }
+</style>
+<main>
+  <h1>Glowfen Post</h1>
+  <p>Light the three waymarkers before the marsh mail comes in. Move with the arrow keys, WASD, or the buttons below.</p>
+  <div class="world">
+    <canvas id="world" width="224" height="144" tabindex="0" aria-label="Glowfen Post marsh map. Move the courier to the three lanterns."></canvas>
+  </div>
+  <div class="toolbar">
+    <output id="status" aria-live="polite">0 of 3 lanterns lit</output>
+    <div class="directions" aria-label="Move courier">
+      <button type="button" data-dir="left" aria-label="Move left">←</button>
+      <button type="button" data-dir="up" aria-label="Move up">↑</button>
+      <button type="button" data-dir="down" aria-label="Move down">↓</button>
+      <button type="button" data-dir="right" aria-label="Move right">→</button>
+    </div>
+    <button type="button" id="reset">Restart</button>
+  </div>
+  <figure>
+    <figcaption>Pixel atlas. Courier, reed bank, raised plank, dormant waymarker, lit waymarker, post hut.</figcaption>
+    <canvas id="atlas" class="atlas" width="144" height="24" role="img" aria-label="Pixel atlas for the courier, ground, bridge, lantern and hut."></canvas>
+  </figure>
+</main>
+<script src="glowfen.js" defer></script>
+</html>
