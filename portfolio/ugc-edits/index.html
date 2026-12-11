@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two vertical editing samples by Dustin Liang.">
+  <title>Vertical editing samples · Dustin Liang</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; color: #fff0d6; background: #142021; }
+    body { margin: auto; max-width: 52rem; padding: clamp(1rem, 4vw, 3rem); }
+    header { margin-bottom: 1.5rem; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.12; }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin: .8rem 0 .5rem; }
+    h2 { font-size: 1.45rem; margin: 0 0 .4rem; }
+    p { color: #d1dbd6; margin: 0 0 .85rem; }
+    a { color: #ffda9a; text-underline-offset: .2em; }
+    a:focus-visible, video:focus-visible { outline: 2px solid #ffda9a; outline-offset: 4px; }
+    main { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+    article { padding: 1rem; background: #203031; border: 1px solid #49615b; border-radius: .65rem; }
+    video { display: block; width: 100%; max-width: 17rem; margin: auto; aspect-ratio: 9 / 16; border-radius: .35rem; background: #101818; }
+    footer { margin-top: 1.3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">Dustin Liang’s portfolio</a>
+    <h1>Vertical editing samples</h1>
+    <p>Two scripted spec edits with licensed Mixkit stock footage, synthetic voice-over, and on-screen captions.</p>
+  </header>
+  <main>
+    <article>
+      <h2 id="tide-title">TideStamp Press</h2>
+      <p>14 seconds · A UGC-style game teaser with a live puzzle demonstration.</p>
+      <video controls playsinline preload="metadata" poster="tidestamp-ugc-spec-poster.jpg" aria-labelledby="tide-title" src="tidestamp-ugc-spec.mp4"></video>
+    </article>
+    <article>
+      <h2 id="verify-title">Verify your download</h2>
+      <p>14 seconds · A presenter-led explainer with an original checksum demonstration.</p>
+      <video controls playsinline preload="metadata" poster="verify-your-download-poster.jpg" aria-labelledby="verify-title" src="verify-your-download.mp4"></video>
+    </article>
+  </main>
+  <footer>
+    <p>Contact <a href="mailto:dustinliang666@gmail.com">dustinliang666@gmail.com</a></p>
+  </footer>
+</body>
+</html>
