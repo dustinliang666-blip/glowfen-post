@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="转动棱镜，点亮三座青瓷庭院的原创网页解谜游戏。">
+  <title>回声庭院 · Echo Garden | MiniMax M4</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.55 system-ui, "Microsoft YaHei", sans-serif; color: #e1f1df; background: #091b17; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% 18%, #1a342a, #091b17 65%); }
+    main { max-width: 68rem; margin: auto; padding: clamp(1rem, 4vw, 3.4rem); }
+    header { display: flex; align-items: end; justify-content: space-between; gap: .75rem; margin-bottom: 1.35rem; flex-wrap: wrap; }
+    h1 { margin: 0; font: 680 clamp(2rem, 5.5vw, 4rem)/1.06 Georgia, "Microsoft YaHei", serif; letter-spacing: .06em; }
+    header p { margin: .34rem 0 0; color: #a4c9b4; font-size: .92rem; letter-spacing: .16em; }
+    header small { color: #d1c0a0; font-size: .82rem; }
+    .play { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, .52fr); align-items: start; gap: clamp(1rem, 4vw, 2.4rem); }
+    .board { position: relative; width: 100%; aspect-ratio: 1; border: 1px solid #648d76; border-radius: 1.05rem; overflow: hidden; background: #102822; isolation: isolate; }
+    canvas, .mirrors { position: absolute; inset: 0; width: 100%; height: 100%; }
+    button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+    button:focus-visible { outline: 2px solid #fff1ad; outline-offset: 3px; }
+    .mirror { position: absolute; width: 11.65%; height: 11.65%; transform: translate(-50%, -50%); border: 0; border-radius: .6rem; color: transparent; background: transparent; }
+    .mirror:hover { box-shadow: 0 0 0 1px #adf9d3; }
+    .mirror:focus-visible { outline-offset: 0; }
+    aside { display: grid; gap: 1rem; }
+    .panel { border: 1px solid #446b56; border-radius: .85rem; background: #142b22; padding: 1rem; }
+    h2 { font-size: 1.11rem; margin: 0 0 .32rem; }
+    .panel p { margin: 0; color: #b9d6c3; }
+    #status { font-weight: 600; color: #ffe9a2; margin-top: .55rem; min-height: 1.55em; }
+    .buttons, .levels { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .buttons button, .levels button { border: 1px solid #648d76; border-radius: .5rem; background: #122d23; min-height: 2.7rem; padding: .4rem .8rem; }
+    button[aria-current="true"] { background: #c0ddad; color: #142b22; border-color: #c0ddad; }
+    .buttons button:disabled { cursor: default; opacity: .52; }
+    #next { background: #ffe19a; color: #302310; border-color: #ffe19a; }
+    footer { margin-top: 1rem; color: #a4c9b4; font-size: .8rem; }
+    @media (max-width: 42rem) { .play { grid-template-columns: minmax(0, 1fr); gap: .75rem; } aside { gap: .6rem; } header { margin-bottom: .8rem; } .panel { padding: .75rem; } }
+  </style>
+  <script defer src="echo-core.js"></script>
+  <script defer src="echo-view.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div><h1>回声庭院</h1><p>ECHO GARDEN</p></div>
+      <small>MiniMax M4</small>
+    </header>
+    <div class="play">
+      <section class="board" aria-label="光线解谜棋盘">
+        <canvas id="garden" width="540" height="540" aria-hidden="true"></canvas>
+        <div class="mirrors" id="mirrors"></div>
+      </section>
+      <aside>
+        <div class="panel">
+          <h2 id="level-name">青苔门</h2>
+          <p>转动棋盘中的棱镜，让光照亮每盏庭灯。</p>
+          <p id="status" role="status" aria-live="polite"></p>
+        </div>
+        <nav class="levels" id="levels" aria-label="庭院关卡"></nav>
+        <div class="buttons">
+          <button id="undo" type="button">撤销</button>
+          <button id="reset" type="button">重置</button>
+          <button id="next" type="button" hidden>下一关</button>
+        </div>
+      </aside>
+    </div>
+    <footer>光路求解器由 MiniMax M4 生成 · 界面与验收由 Codex 协作完成</footer>
+  </main>
+</body>
+</html>
