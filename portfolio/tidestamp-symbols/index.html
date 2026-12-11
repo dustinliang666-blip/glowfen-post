@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142b2a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="description" content="A wordless tidal printing puzzle. Code and interface developed with Codex.">
+  <title>TideStamp Press</title>
+  <link rel="stylesheet" href="./studio.css">
+  <script type="module" src="./studio.mjs"></script>
+</head>
+<body>
+  <main class="studio" aria-label="TideStamp Press">
+    <header class="masthead">
+      <div class="identity"><span class="logo" aria-hidden="true"><i></i></span><h1>TideStamp Press</h1></div>
+      <nav id="rounds" class="rounds" aria-label="Puzzles"></nav>
+    </header>
+    <section class="card sample" aria-label="Target print">
+      <header class="card-top">
+        <span class="glyph target-icon" aria-hidden="true"></span>
+        <div id="matches" class="matches" aria-label="Matching squares"></div>
+      </header>
+      <div id="target" class="grid target" aria-label="Sample to match"></div>
+    </section>
+    <section class="card plate" aria-label="Printing plate">
+      <header class="card-top">
+        <span class="glyph press-icon" aria-hidden="true"></span>
+        <div id="tides" class="tides" aria-label="Tide forecast"></div>
+      </header>
+      <div id="board" class="grid board" role="group" aria-label="Choose a square"></div>
+    </section>
+    <section class="card tools" aria-label="Stamp controls">
+      <div id="stamps" class="stamps" role="group" aria-label="Choose a stamp"></div>
+      <div class="actions">
+        <button type="button" id="undo" class="small" aria-label="Undo last stamp"><i class="glyph undo-icon" aria-hidden="true"></i></button>
+        <button type="button" id="press" class="primary" aria-label="Press stamp"><i class="glyph press-icon" aria-hidden="true"></i></button>
+        <button type="button" id="reset" class="small" aria-label="Restart puzzle"><i class="glyph reset-icon" aria-hidden="true"></i></button>
+        <button type="button" id="next" class="primary" aria-label="Next puzzle" hidden><i class="glyph arrow-icon" aria-hidden="true"></i></button>
+      </div>
+    </section>
+  </main>
+  <span id="voice" class="sr-only" role="status" aria-live="polite"></span>
+</body>
+</html>
