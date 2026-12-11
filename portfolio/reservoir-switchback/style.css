@@ -32,6 +32,9 @@ canvas:active { cursor: grabbing; }
 kbd { color: #edf4ed; border: 1px solid #486366; border-radius: 4px; margin: 0 .17em 0 .55em; padding: .07em .3em; }
 kbd:first-child { margin-left: 0; }
 .route { margin: 9px 0 0; }
+.reel { margin: .7rem 0 0; font-size: .85rem; }
+.reel a { color: #ebb56a; text-underline-offset: .2em; }
+.reel a:focus-visible { outline: 2px solid #ebb56a; outline-offset: 3px; }
 .route span { color: #ebb56a; }
 .route span + span, .route span:nth-child(2) { color: #86cbda; }
 .touch-keys { display: none; gap: 4px; user-select: none; touch-action: none; }

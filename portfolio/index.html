@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Original pixel-art samples by Dustin Liang, including a game-scale storefront, river props and character animation.">
-  <title>Pixel art portfolio · Dustin Liang</title>
+  <meta name="description" content="Original work by Dustin Liang in pixel art, gameplay video and Blender physics.">
+  <title>Game art &amp; motion portfolio · Dustin Liang</title>
   <style>
     :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; background: #162126; color: #f5ebd7; }
     body { margin: 0 auto; max-width: 64rem; padding: clamp(1.2rem, 5vw, 3.5rem); }
@@ -19,38 +19,75 @@
     article { border: 1px solid #3b5054; border-radius: .7rem; overflow: hidden; background: #1d2930; }
     article img { width: 100%; height: auto; display: block; image-rendering: pixelated; }
     .copy { padding: 1rem 1.15rem .55rem; }
+    section + section { margin-top: 2.5rem; }
+    section > h2 { margin-bottom: 1rem; }
+    article h3 { font-family: Georgia, serif; font-size: 1.45rem; line-height: 1.15; margin: 0 0 .6rem; }
+    .motion article { display: flex; flex-direction: column; }
+    .motion video { display: block; width: min(100%, 17rem); height: auto; margin: auto auto 1rem; border-radius: .35rem; background: #0c1518; }
+    .motion video:focus-visible { outline: 2px solid #f2cf92; outline-offset: 3px; }
     footer { border-top: 1px solid #3b5054; margin-top: 2rem; padding-top: 1rem; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Pixel art portfolio</h1>
-    <p>Dustin Liang · Game-scale buildings, props and character animation</p>
+    <h1>Game art &amp; motion portfolio</h1>
+    <p>Dustin Liang · Pixel art, gameplay capture and Blender physics</p>
+    <p><a href="#motion">Jump to motion studies</a></p>
   </header>
-  <main class="grid">
-    <article>
-      <img src="corner-street-preview.png" width="512" height="384" alt="A terracotta-roof shop with a striped awning beside a street corner">
-      <div class="copy">
-        <h2>Corner shop</h2>
-        <p>A 48 px storefront study on an overhead square grid. The roof, awning and doorway read separately at game scale.</p>
-        <p><a href="corner-street-at-1x.png">View the street at actual size</a></p>
+  <main>
+    <section aria-labelledby="pixel-art">
+      <h2 id="pixel-art">Pixel art</h2>
+      <div class="grid">
+        <article>
+          <img src="corner-street-preview.png" width="512" height="384" alt="A terracotta-roof shop with a striped awning beside a street corner">
+          <div class="copy">
+            <h3>Corner shop</h3>
+            <p>A 48 px storefront study on an overhead square grid. The roof, awning and doorway read separately at game scale.</p>
+            <p><a href="corner-street-at-1x.png">View the street at actual size</a></p>
+          </div>
+        </article>
+        <article>
+          <img src="river-props-preview.jpg" width="480" height="360" alt="Twelve sprites: lantern, satchel, post box, bell, compass, canoe, rope, sign, lily, frog, crate and stone gauge">
+          <div class="copy">
+            <h3>Glowfen River Props</h3>
+            <p>Twelve preview sprites from a 28-prop collection. Each source sprite fits a 16 × 16 px tile.</p>
+            <p><a href="../">Play the Glowfen Post tile demo</a></p>
+          </div>
+        </article>
+        <article>
+          <div class="copy">
+            <h3>Siltback</h3>
+            <p>A small creature with two four-frame animations. Body weight and silhouette change between idle and release.</p>
+            <p><a href="../siltback/">See both animations</a></p>
+          </div>
+        </article>
       </div>
-    </article>
-    <article>
-      <img src="river-props-preview.jpg" width="480" height="360" alt="Twelve sprites: lantern, satchel, post box, bell, compass, canoe, rope, sign, lily, frog, crate and stone gauge">
-      <div class="copy">
-        <h2>Glowfen River Props</h2>
-        <p>Twelve preview sprites from a 28-prop collection. Each source sprite fits a 16 × 16 px tile.</p>
-        <p><a href="../">Play the Glowfen Post tile demo</a></p>
+    </section>
+    <section class="motion" aria-labelledby="motion">
+      <h2 id="motion">Motion studies</h2>
+      <div class="grid">
+        <article id="reservoir-reel">
+          <div class="copy">
+            <h3 id="reservoir-title">Reservoir Switchback</h3>
+            <p>A 15-second vertical gameplay reel follows the amber stair, opens the sluice and lights the beacon.</p>
+            <p><a href="reservoir-switchback/">Play in your browser</a> · <a href="motion/reservoir-switchback-reel.mp4">Open the gameplay MP4</a></p>
+          </div>
+          <video controls playsinline preload="none" width="540" height="960" poster="motion/reservoir-switchback-poster.jpg" aria-labelledby="reservoir-title">
+            <source src="motion/reservoir-switchback-reel.mp4" type="video/mp4">
+          </video>
+        </article>
+        <article id="parcel-sorter">
+          <div class="copy">
+            <h3 id="parcel-title">Parcel Sorter</h3>
+            <p>A Blender rigid-body study with 256 parcels and a moving pusher. The vertical preview shows the baked simulation in motion.</p>
+            <p><a href="motion/parcel-sorter-preview.mp4">Open the simulation MP4</a></p>
+          </div>
+          <video controls playsinline preload="none" width="540" height="960" poster="motion/parcel-sorter-poster.jpg" aria-labelledby="parcel-title">
+            <source src="motion/parcel-sorter-preview.mp4" type="video/mp4">
+          </video>
+        </article>
       </div>
-    </article>
-    <article>
-      <div class="copy">
-        <h2>Siltback</h2>
-        <p>A small creature with two four-frame animations. Body weight and silhouette change between idle and release.</p>
-        <p><a href="../siltback/">See both animations</a></p>
-      </div>
-    </article>
+    </section>
   </main>
   <footer>
     <p>Original samples made with Codex assistance. <a href="mailto:dustinliang666@gmail.com">Contact Dustin Liang</a></p>
