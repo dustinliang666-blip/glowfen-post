@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540"><title>Document handoff complete</title>
+<g>
+ <path d="M293 270H344C382 270 394 231 438 231H508C553 231 565 270 603 270H667" fill="none" stroke="#34465d" stroke-width="22" stroke-linecap="round"/>
+ <path d="M293 270H344C382 270 394 231 438 231H508C553 231 565 270 603 270H667" fill="none" stroke="#78a8bd" stroke-width="2" stroke-linecap="round"/>
+ <circle cx="347" cy="270" r="6" fill="#88acbf"/>
+ <circle cx="477" cy="231" r="5" fill="#88acbf"/>
+ <circle cx="603" cy="270" r="6" fill="#88acbf"/>
+ <rect x="96" y="171" width="220" height="198" rx="24" fill="#0d1422"/>
+ <rect x="88" y="158" width="220" height="198" rx="24" fill="#243047" stroke="#425671" stroke-width="2"/>
+ <rect x="112" y="185" width="172" height="147" rx="15" fill="#182437"/>
+ <path d="M145 222h77l22 22v54H145z" fill="#345073" stroke="#6b95ad" stroke-width="2"/>
+ <path d="M221 223v23h22m-75 5h35m-35 17h53m-53 16h42" fill="none"
+   stroke="#adc8d4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="671" y="171" width="220" height="198" rx="24" fill="#0d1422"/>
+ <rect x="659" y="158" width="220" height="198" rx="24" fill="#243047" stroke="#425671" stroke-width="2"/>
+ <rect x="683" y="185" width="172" height="147" rx="15" fill="#182437"/>
+ <rect x="707" y="219" width="101" height="83" rx="12" fill="#36516b"/>
+ <rect x="718" y="208" width="101" height="83" rx="12" fill="#526e83" stroke="#86a8bf" stroke-width="2"/>
+ <path d="M741 232h47m-47 14h40m-40 14h51" stroke="#c1d7df" stroke-width="4" stroke-linecap="round"/>
+</g><g transform="translate(757 270)">
+<g>
+ <circle cx="0" cy="0" r="32" fill="#153a43" stroke="#73e0d2" stroke-width="3"/>
+ <path d="M-13 0l8 8 18-20" fill="none" stroke="#b3fff1" stroke-width="6"
+  stroke-linejoin="round" stroke-linecap="round"/>
+</g></g></svg>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play Dustin Liang's six-second vector animation and book a custom web animation.">
+  <title>Lottie web animation · Dustin Liang</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.55 system-ui, sans-serif;
+      background: #162126;
+      color: #f5ebd7;
+    }
+    body { margin: 0 auto; max-width: 64rem; padding: clamp(1.2rem, 5vw, 3.5rem); }
+    a { color: #f2cf92; text-underline-offset: .2em; }
+    h1 { font: 700 clamp(2rem, 6vw, 3.7rem)/1.08 Georgia, serif; margin: 1.3rem 0 .7rem; }
+    p { color: #cfd5c8; max-width: 61ch; margin: 0 0 1.1rem; }
+    .book {
+      display: inline-block;
+      box-sizing: border-box;
+      min-height: 44px;
+      padding: .6rem .95rem;
+      border-radius: .35rem;
+      background: #f2cf92;
+      color: #17252b;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .sample { max-width: 54rem; margin: 1.75rem 0 1.65rem; }
+    .stage {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #141f31;
+      border: 1px solid #3b5054;
+      border-radius: .7rem;
+    }
+    .stage img, .stage .loop { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .85rem; margin-bottom: .65rem; }
+    .controls:has(button[hidden]) { display: none; }
+    .controls button {
+      min-height: 44px;
+      border: 1px solid #82a7ab;
+      border-radius: .35rem;
+      padding: .47rem .75rem;
+      background: #20343b;
+      color: #fff3dd;
+      font: inherit;
+      cursor: pointer;
+    }
+    button[aria-disabled="true"] { cursor: wait; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #f2cf92; outline-offset: 4px; }
+    .notes { padding-top: 1rem; border-top: 1px solid #3b5054; }
+  </style>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Portfolio"><a href="../">← Back to portfolio</a></nav>
+  <main>
+    <h1>Lottie animation for the web</h1>
+    <p>Book an original 4–8 second vector animation for a website or product interface. I deliver the first version in three days once your brief and assets are ready.</p>
+    <a class="book" href="https://www.freelancer.com/service/web_animation/custom-lottie-web-animation">Book on Freelancer for US$149</a>
+    <figure class="sample" aria-label="Document handoff animation">
+      <figcaption class="controls">
+        <button type="button" id="play" hidden>Play 6-second loop</button>
+        <span id="status" role="status"></span>
+      </figcaption>
+      <div class="stage">
+        <img id="still" src="document-handoff-fallback.svg" width="960" height="540" alt="A document travels from an outbox to a destination, where a check mark confirms receipt.">
+        <div id="loop" class="loop" aria-hidden="true" hidden></div>
+      </div>
+    </figure>
+    <div class="notes">
+      <p>Includes Lottie JSON, a static SVG fallback, an MP4 preview, integration notes, and one round of revisions.</p>
+      <p>Dustin Liang made this sample with Codex assistance.</p>
+    </div>
+  </main>
+</body>
+</html>
