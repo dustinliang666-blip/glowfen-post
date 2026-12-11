@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A fixed-price Chromium release review for small websites and browser games. Three flows, desktop and mobile layouts, and a reproducible evidence report.">
+  <title>Browser release review · Dustin Liang</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; background: #162126; color: #f5ebd7; }
+    * { box-sizing: border-box; }
+    body { max-width: 64rem; margin: 0 auto; padding: clamp(1.15rem, 5vw, 3.5rem); }
+    a { color: #f2cf92; text-underline-offset: .2em; }
+    a:focus { outline: 2px solid #f2cf92; outline-offset: 4px; }
+    header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .7rem 1.2rem; padding-bottom: 1.25rem; border-bottom: 1px solid #3b5054; color: #cfd5c8; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.1; }
+    h1 { font-size: clamp(2.65rem, 6.8vw, 5.15rem); max-width: 12ch; letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.7rem, 3.8vw, 2.6rem); letter-spacing: -.02em; }
+    h3 { font-size: 1rem; }
+    p { color: #cfd5c8; }
+    .intro { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(1.1rem, 4vw, 3.2rem); align-items: end; padding: clamp(2rem, 7vw, 5rem) 0 3rem; }
+    .intro p { margin-top: 1rem; max-width: 40ch; }
+    .offer { background: #1d2930; border: 1px solid #3b5054; border-radius: .65rem; padding: clamp(1rem, 3vw, 1.75rem); }
+    .price { display: block; font: 2rem/1.2 Georgia, serif; color: #f5ebd7; }
+    .offer p { margin: .35rem 0 1.1rem; }
+    .button { display: inline-block; background: #f2cf92; color: #162126; border-radius: .3rem; padding: .62rem .95rem; font-weight: 700; text-decoration: none; }
+    .button:hover { background: #ffe2b3; }
+    .scope { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(1rem, 4vw, 3.2rem); border-block: 1px solid #3b5054; padding: 1.65rem 0; }
+    .scope h2 { margin-bottom: .55rem; }
+    .scope ul { margin: 0; padding-left: 1.2rem; color: #cfd5c8; }
+    .scope li + li { margin-top: .3rem; }
+    .evidence { margin-top: 2.6rem; }
+    .evidence > p { margin: .55rem 0 1.1rem; max-width: 62ch; }
+    .rows { display: grid; gap: .6rem; }
+    .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: .4rem 1rem; padding: 1rem 1.1rem; border: 1px solid #3b5054; border-radius: .4rem; background: #1d2930; }
+    .row p { margin-top: .2rem; }
+    footer { margin-top: 2.4rem; padding: 1rem 0 0; border-top: 1px solid #3b5054; }
+    @media (max-width: 42rem) { .intro, .scope, .row { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header><span>Dustin Liang</span><a href="../">Game art &amp; motion portfolio</a></header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">Browser release review</h1>
+        <p>Find what stops a visitor from completing the three things your site or browser game needs them to do.</p>
+      </div>
+      <div class="offer">
+        <strong class="price">US$149</strong>
+        <p>Fixed scope for one release. Send the preview link, three flows and your target date. I will confirm availability, scope and payment terms by email.</p>
+        <a class="button" href="mailto:dustinliang666@gmail.com?subject=Browser%20release%20review&amp;body=Hi%20Dustin%2C%0A%0APreview%20URL%3A%0AThe%20three%20flows%20I%20want%20checked%3A%0ATarget%20release%20date%3A%0A%0AThanks">Request a release review</a>
+      </div>
+    </section>
+    <section class="scope" aria-labelledby="scope">
+      <div>
+        <h2 id="scope">What I test</h2>
+        <p>Three agreed flows on one public or staging build. Typical choices are a signup, a download, and a game's first objective or reset. I check Chromium desktop and an emulated mobile viewport, with keyboard checks where relevant. Checkout checks use your sandbox.</p>
+      </div>
+      <div>
+        <h2>What you get</h2>
+        <ul>
+          <li>A pass or fail for each flow and viewport.</li>
+          <li>Reproduction steps, expected and observed behavior, and screenshots where they help.</li>
+          <li>One retest of the reported issues after a fix.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="evidence" aria-labelledby="evidence">
+      <h2 id="evidence">Example findings</h2>
+      <p>Verified on my own demo and synthetic fixtures. The fixture includes deliberate failures to show what the report looks like when a build needs work.</p>
+      <div class="rows">
+        <article class="row">
+          <h3>Gameplay objective</h3>
+          <div>
+            <p><strong>Expected.</strong> Opening the sluice lets the player reach and light the beacon.</p>
+            <p><strong>Observed.</strong> The recorded run reached both objectives. <a href="../#reservoir-reel">Watch the gameplay run</a></p>
+          </div>
+        </article>
+        <article class="row">
+          <h3>Published video downloads</h3>
+          <div>
+            <p><strong>Expected.</strong> Both downloaded previews match the files selected for release.</p>
+            <p><strong>Observed.</strong> Each public MP4 matched its source size and SHA-256 digest. <a href="sample-evidence.json">View the sample evidence</a></p>
+          </div>
+        </article>
+        <article class="row">
+          <h3>Changed release fixture</h3>
+          <div>
+            <p><strong>Expected.</strong> Flag changes in a fixture while accepting a clean baseline.</p>
+            <p><strong>Observed.</strong> The clean fixture passed. The modified fixture reported one missing file, one unexpected file and one same-size file with changed content.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><p>I use Codex to assist with test setup and check the observed results against the agreed flows.</p></footer>
+</body>
+</html>

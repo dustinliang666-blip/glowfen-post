@@ -1,0 +1,55 @@
+{
+  "verified_on": "2026-12-11",
+  "demo_release": "bfe17cdd02f91a39a4aaf6f7be95c3f13eec7b9d",
+  "checks": [
+    {
+      "flow": "Reservoir Switchback objective",
+      "result": "pass",
+      "expected": "Sluice opened and beacon relit",
+      "observed": {
+        "powered": true,
+        "completed": true
+      },
+      "evidence": "../#reservoir-reel"
+    },
+    {
+      "flow": "Compare published downloads with release originals",
+      "result": "pass",
+      "expected": "Byte counts and SHA-256 digests match",
+      "observed": [
+        {
+          "file": "reservoir-switchback-reel.mp4",
+          "bytes": 986849,
+          "sha256": "6c2e9ade26263ef4abed245a861162efeed762725c9d7f458a9c36f30e023f90"
+        },
+        {
+          "file": "parcel-sorter-preview.mp4",
+          "bytes": 153983,
+          "sha256": "961a425199493920f2b889cff100ca76a60592f3113106aa644062b1d64e4254"
+        }
+      ]
+    },
+    {
+      "flow": "Compare seeded synthetic staging files with a clean manifest",
+      "result": "expected failure captured",
+      "observed": {
+        "clean_fixture": "all assets match",
+        "changes": [
+          {
+            "path": "docs and notes/release.txt",
+            "state": "modified",
+            "size_changed": false
+          },
+          {
+            "path": "empty.dat",
+            "state": "missing"
+          },
+          {
+            "path": "unlisted.txt",
+            "state": "unexpected"
+          }
+        ]
+      }
+    }
+  ]
+}
