@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee7d7">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>TideStamp Press</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./main.mjs"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <div class="brand">
+      <span class="brand-seal" aria-hidden="true">潮</span>
+      <div class="brand-copy">
+        <h1 data-copy="title">TideStamp Press</h1>
+        <p id="alternate-title" lang="zh-CN">潮汐印坊</p>
+      </div>
+    </div>
+    <div class="masthead-aside">
+      <p class="premise" data-copy="premise">Three stamps. Three tides. Match the sample.</p>
+      <button id="sound-toggle" class="quiet sound-toggle" type="button" aria-pressed="false">Sound off</button>
+      <button id="language-toggle" class="quiet language-toggle" type="button" lang="zh-CN" title="Switch to Chinese">中文</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="chapter">
+      <div class="chapter-copy">
+        <h2 id="level-name"></h2>
+        <p id="level-hint"></p>
+      </div>
+      <nav id="levels" class="levels" aria-label="Choose a level" data-aria="levels"></nav>
+    </div>
+
+    <div class="workbench">
+      <section class="plate panel" aria-labelledby="plate-title">
+        <div class="panel-head">
+          <h3 id="plate-title" data-copy="plate">Printing plate</h3>
+          <div class="plate-meta">
+            <p id="moves-left" class="moves-left"></p>
+            <div id="tide" class="tide"></div>
+          </div>
+        </div>
+        <ol id="tide-forecast" class="tide-forecast" aria-label="Three upcoming tides" data-aria="forecast"></ol>
+        <div id="plate-well" class="plate-well">
+          <div id="board" class="grid board" role="group" aria-label="Printing plate grid" data-aria="board" aria-describedby="feedback"></div>
+        </div>
+        <p id="feedback" class="feedback" role="status"></p>
+        <div class="action-bar">
+          <div id="placement" class="actions">
+            <button id="confirm" class="primary" type="button" disabled data-copy="confirm">Press stamp</button>
+            <button id="cancel" class="quiet" type="button" hidden data-copy="cancel">Cancel preview</button>
+          </div>
+          <div id="end-actions" class="actions" hidden>
+            <button id="next-level" class="primary" type="button" hidden data-copy="nextLevel">Next level</button>
+            <button id="round-replay" class="primary" type="button" data-copy="roundReplay">Replay round</button>
+            <button id="solution-replay" type="button" data-copy="solutionReplay">Show solution</button>
+          </div>
+          <button id="undo" class="quiet" type="button" disabled data-copy="undo">Undo stamp</button>
+        </div>
+        <div id="replay-controls" class="replay-controls" hidden>
+          <p id="replay-position"></p>
+          <div class="actions">
+            <button id="previous" type="button" data-copy="previous">Previous</button>
+            <button id="next" class="primary" type="button" data-copy="next">Next</button>
+            <button id="exit-replay" class="quiet" type="button" data-copy="exitReplay">Exit replay</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="sample panel" aria-labelledby="sample-title">
+        <div class="sample-copy">
+          <h3 id="sample-title" data-copy="sample">Sample print</h3>
+          <p class="sample-note" data-copy="sampleNote">Match each ink color and position.</p>
+          <p id="alignment" class="alignment"></p>
+        </div>
+        <div id="target" class="grid target" role="img"></div>
+      </section>
+
+      <section class="tools panel" aria-labelledby="tools-title">
+        <h3 id="tools-title" data-copy="tools">Stamps</h3>
+        <div id="stamps" class="stamps" role="group" aria-label="Choose a stamp" data-aria="stamps"></div>
+        <div class="tools-foot">
+          <button id="retry" class="quiet" type="button" data-copy="retry">Restart level</button>
+          <details>
+            <summary data-copy="rules">How to play</summary>
+            <p data-copy="rulePlacement">Use each stamp once. Choose a stamp, then pick a square as its top-left corner. The stamp must cover only empty squares inside the plate.</p>
+            <p data-copy="ruleTide">Each stamp triggers a tide that moves the whole row or column at the placement point by one square. Ink pushed off an edge wraps to the opposite side.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+    <noscript><p>Enable JavaScript to play. <span lang="zh-CN">请开启 JavaScript 后进入印坊。</span></p></noscript>
+  </main>
+</body>
+</html>
