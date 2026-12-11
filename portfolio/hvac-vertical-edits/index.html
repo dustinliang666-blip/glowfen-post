@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two original vertical editing samples for a fictional home HVAC service.">
+  <title>HVAC vertical edit samples · Dustin Liang</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; color: #f5ebd7; background: #162126; }
+    body { margin: 0 auto; max-width: 53rem; padding: clamp(1.25rem, 4vw, 3rem); }
+    header { margin-bottom: 1.85rem; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
+    h1 { font-size: clamp(2.1rem, 6vw, 3.35rem); margin: .9rem 0 .6rem; }
+    h2 { font-size: 1.4rem; margin: 0 0 .65rem; }
+    p { color: #cfd5c8; max-width: 59ch; margin: 0; }
+    a { color: #f2cf92; text-underline-offset: .2em; }
+    a:focus-visible, video:focus-visible, summary:focus-visible { outline: 2px solid #f2cf92; outline-offset: 3px; }
+    .samples { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+    article { padding: 1.05rem; border: 1px solid #435352; border-radius: .7rem; background: #213133; }
+    video { display: block; width: 100%; max-width: 21rem; aspect-ratio: 9 / 16; border-radius: .35rem; margin-inline: auto; background: #131d21; }
+    details { margin-top: .8rem; color: #cfd5c8; }
+    details p { margin-top: .5rem; }
+    summary { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">Dustin Liang’s portfolio</a>
+    <h1>HVAC vertical edit samples</h1>
+    <p>Two 17-second cuts for a fictional HVAC service. The stills and voice-over are AI-generated. I assembled the cuts, timed the captions, and checked the exports.</p>
+  </header>
+  <main class="samples">
+    <article aria-labelledby="uneven-title">
+      <h2 id="uneven-title">Upstairs still warm?</h2>
+      <video controls playsinline preload="metadata" aria-labelledby="uneven-title">
+        <source src="uneven-cooling-spec.mp4" type="video/mp4">
+        <track kind="captions" src="uneven-cooling-spec.vtt" srclang="en" label="English">
+        <a href="uneven-cooling-spec.mp4">Open or download the video</a>
+      </video>
+      <details><summary>Transcript</summary>
+        <p>Is upstairs warm while downstairs feels cool? Start with a home comfort check. A technician can check your airflow, thermostat, and system. Book a diagnostic visit.</p>
+      </details>
+    </article>
+    <article aria-labelledby="running-title">
+      <h2 id="running-title">AC on. Room still warm.</h2>
+      <video controls playsinline preload="metadata" aria-labelledby="running-title">
+        <source src="running-warm-spec.mp4" type="video/mp4">
+        <track kind="captions" src="running-warm-spec.vtt" srclang="en" label="English">
+        <a href="running-warm-spec.mp4">Open or download the video</a>
+      </video>
+      <details><summary>Transcript</summary>
+        <p>AC running but the room still feels warm? Tell us what changed and when it started. We’ll check the airflow and system, then explain your options. Request an AC service visit.</p>
+      </details>
+    </article>
+  </main>
+</body>
+</html>
