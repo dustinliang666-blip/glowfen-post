@@ -25,6 +25,12 @@
     .motion article { display: flex; flex-direction: column; }
     .motion video { display: block; width: min(100%, 17rem); height: auto; margin: auto auto 1rem; border-radius: .35rem; background: #0c1518; }
     .motion video:focus-visible { outline: 2px solid #f2cf92; outline-offset: 3px; }
+    .service-list { list-style: none; margin: 0; padding: 0; }
+    .service-list li { padding: .65rem 0; }
+    .service-list li + li { border-top: 1px solid #3b5054; }
+    .service-list li > a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem .8rem; }
+    .service-list strong { white-space: nowrap; }
+    .service-list small { display: block; color: #cfd5c8; margin-top: .12rem; }
     footer { border-top: 1px solid #3b5054; margin-top: 2rem; padding-top: 1rem; }
   </style>
 </head>
@@ -32,9 +38,33 @@
   <header>
     <h1>Game art &amp; motion portfolio</h1>
     <p>Dustin Liang · Pixel art, gameplay capture and Blender physics</p>
-    <p><a href="#motion">Jump to motion studies</a> · <a href="web-motion/">Try a Lottie web animation</a> · <a href="trailer-music/">Hear trailer music</a> · <a href="release-review/">Browser release review</a> · <a href="tidestamp-press/">Play TideStamp Press</a></p>
+    <p><a href="#fixed-price-services">Fixed-price services</a> · <a href="#motion">Jump to motion studies</a> · <a href="web-motion/">Try a Lottie web animation</a> · <a href="trailer-music/">Hear trailer music</a> · <a href="release-review/">Browser release review</a> · <a href="tidestamp-press/">Play TideStamp Press</a></p>
   </header>
   <main>
+    <section id="fixed-price-services" aria-labelledby="services-title">
+      <h2 id="services-title">Fixed-price services</h2>
+      <p>Review the full scope and order on Freelancer.</p>
+      <div class="grid">
+        <article class="copy" aria-labelledby="production-services">
+          <h3 id="production-services">Game and web production</h3>
+          <ul class="service-list">
+            <li><a href="https://www.freelancer.com/service/software_testing/browser-game-qa-flows-and-one-retest">Browser game QA <strong>US$149</strong></a><small>Three agreed flows and one retest.</small></li>
+            <li><a href="https://www.freelancer.com/service/web_animation/custom-lottie-web-animation">Lottie web animation <strong>US$149</strong></a><small>One vector animation, with JSON, SVG and MP4.</small></li>
+            <li><a href="https://www.freelancer.com/service/video_editing/two-captioned-vertical-short-videos">Two captioned vertical edits <strong>US$119</strong></a><small>Two 15–30 second MP4 clips with SRT captions.</small></li>
+            <li><a href="https://www.freelancer.com/service/pixel_art/custom-pixel-art-props-for-d-games">Custom pixel-art props <strong>US$125</strong></a><small>Fourteen props with transparent PNGs and a sprite atlas.</small></li>
+            <li><a href="https://www.freelancer.com/service/game_music_soundtrack_composition/original-music-for-cozy-game-trailers">Original trailer music <strong>US$149</strong></a><small>Up to 60 seconds timed to your cut. <a href="trailer-music/">Hear the audition</a>.</small></li>
+          </ul>
+        </article>
+        <article class="copy" aria-labelledby="data-services">
+          <h3 id="data-services">Data conversion and checks</h3>
+          <ul class="service-list">
+            <li><a href="https://www.freelancer.com/service/excel/pdf-tables-to-excel-with-source-checks">PDF tables to Excel <strong>US$149</strong></a><small>Up to 30 selectable-text pages, with source page references.</small></li>
+            <li><a href="https://www.freelancer.com/service/airtable/gumroad-to-airtable-sales-export-audit">Gumroad and Airtable audit <strong>US$125</strong></a><small>Match sales IDs and report missing or duplicate records.</small></li>
+            <li><a href="https://www.freelancer.com/service/geospatial/gis-coordinate-and-vertical-datum-audit">GIS coordinate and datum audit <strong>US$129</strong></a><small>Check two CSVs for coordinates, units and declared datums.</small></li>
+          </ul>
+        </article>
+      </div>
+    </section>
     <section aria-labelledby="pixel-art">
       <h2 id="pixel-art">Pixel art</h2>
       <div class="grid">
