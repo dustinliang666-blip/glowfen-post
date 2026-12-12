@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A fixed-price software requirements specification and reusable LLM skill with source citations and acceptance tests.">
+  <title>Traceable software requirements · Dustin Liang</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; background: #162126; color: #f5ebd7; }
+    * { box-sizing: border-box; }
+    body { max-width: 64rem; margin: 0 auto; padding: clamp(1.15rem, 5vw, 3.5rem); }
+    a { color: #f2cf92; text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #f2cf92; outline-offset: 4px; }
+    header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1rem; padding-bottom: 1.2rem; border-bottom: 1px solid #3b5054; color: #cfd5c8; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.08; }
+    h1 { font-size: clamp(2.15rem, 6.5vw, 4.9rem); max-width: 15ch; letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.65rem, 3.5vw, 2.45rem); }
+    h3 { font-size: 1.05rem; }
+    p, li { color: #cfd5c8; }
+    .intro { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(1.1rem, 4vw, 3.2rem); align-items: center; padding: clamp(1.75rem, 6vw, 4.5rem) 0 2.6rem; }
+    .intro p { margin-top: .75rem; max-width: 44ch; }
+    .offer, .sample { border: 1px solid #3b5054; border-radius: .65rem; background: #1d2930; }
+    .offer { padding: clamp(1.05rem, 3vw, 1.75rem); }
+    .price { font: 2rem/1.2 Georgia, serif; color: #f5ebd7; }
+    .offer p { margin: .5rem 0 .95rem; }
+    .button { display: inline-block; padding: .7rem .95rem; border-radius: .33rem; background: #f2cf92; color: #162126; font-weight: 700; text-decoration: none; }
+    .button:hover { background: #ffe2b3; }
+    .scope { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem 2rem; border-block: 1px solid #3b5054; padding: 1.55rem 0; }
+    .scope h2 { margin-bottom: .52rem; }
+    .scope ul { margin: 0; padding-left: 1.23rem; }
+    .scope li + li { margin-top: .28rem; }
+    .evidence { margin-top: 2.4rem; }
+    .evidence > p { margin: .6rem 0 1rem; max-width: 62ch; }
+    .cards { display: grid; gap: .7rem; }
+    .sample { padding: 1rem 1.15rem; }
+    .sample p { margin-top: .35rem; }
+    .ref { display: block; color: #f2cf92; margin-bottom: .22rem; font-size: .9rem; }
+    .sample details { margin-top: .64rem; }
+    summary { color: #f2cf92; cursor: pointer; min-height: 2.75rem; display: list-item; padding-block: .52rem; }
+    blockquote { margin: .33rem 0 .2rem; border-inline-start: 2px solid #8ca59e; padding-inline-start: .8rem; }
+    blockquote p + p { margin-top: .45rem; }
+    .sample-download { margin-top: 1rem; }
+    footer { border-top: 1px solid #3b5054; padding-top: 1rem; margin-top: 2rem; }
+    @media (max-width: 42rem) { .intro, .scope { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header><span>Dustin Liang</span><a href="../#fixed-price-services">Fixed-price services</a></header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">Traceable software requirements</h1>
+        <p>Turn an approved set of reference pages into requirements a developer can test and a reviewer can trace.</p>
+      </div>
+      <aside class="offer" aria-label="Fixed-price package">
+        <strong class="price">US$149</strong>
+        <p>One workflow, up to 25 text-readable PDF pages, up to 12 confirmed requirements, and one consolidated revision. Four-day delivery.</p>
+        <a class="button" href="https://www.freelancer.com/service/technical_writing/traceable-srs-and-reusable-llm-skill">View and order on Freelancer</a>
+      </aside>
+    </section>
+    <section class="scope" aria-label="Package scope">
+      <div>
+        <h2>What you get</h2>
+        <ul>
+          <li>Editable Markdown specification and JSON traceability register.</li>
+          <li>Acceptance scenarios and a list of decisions still open.</li>
+          <li>Reusable LLM skill with a local checker for source quotes and scenario structure.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What to send</h2>
+        <p>Share your workflow, page count, and intended LLM environment through Freelancer. Supply only authorized reference excerpts with sensitive data removed. Identify which document revisions have been approved.</p>
+      </div>
+    </section>
+    <section class="evidence" aria-labelledby="example">
+      <h2 id="example">Sample invoice intake</h2>
+      <p>This synthetic example shows how a requirement, its acceptance checks, and the source excerpt fit together.</p>
+      <div class="cards">
+        <article class="sample">
+          <span class="ref">REQ-001 · Policy §2.1</span>
+          <h3>Keep one record per vendor and invoice number.</h3>
+          <p><strong>Acceptance.</strong> Uploading a second invoice for vendor V-32 with number 00041 leaves exactly one matching record.</p>
+          <details>
+            <summary>Show approved source</summary>
+            <blockquote><p>An invoice with the same vendor ID and invoice number must not create a second invoice record.</p></blockquote>
+          </details>
+        </article>
+        <article class="sample">
+          <span class="ref">REQ-002 · Policy §2.2</span>
+          <h3>Accept valid PDFs up to 10 MiB.</h3>
+          <p><strong>Acceptance.</strong> A valid PDF at exactly 10 MiB passes the size check. A valid PDF one byte larger is rejected with the documented message.</p>
+          <details>
+            <summary>Show approved source</summary>
+            <blockquote>
+              <p>The upload endpoint accepts PDF files up to 10 MiB.</p>
+              <p>Files over 10 MiB are rejected with the message “File exceeds the 10 MiB limit.”</p>
+            </blockquote>
+          </details>
+        </article>
+        <article class="sample">
+          <span class="ref">Q-001 · Open decision</span>
+          <h3>Set the retention period for rejected uploads.</h3>
+          <p>Finance and Legal still need to confirm the duration and the event that starts it.</p>
+        </article>
+      </div>
+      <p class="sample-download"><a href="sample.md" download>Download the example specification</a></p>
+    </section>
+  </main>
+  <footer><p>I use Codex to assist with the workflow and verify the results against the approved excerpts.</p></footer>
+</body>
+</html>
